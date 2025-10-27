@@ -1,0 +1,11 @@
+Plans for Project
+
+- Set up Client and Server //
+- Client logs in with username and password
+- Password is checked against hash
+- Client logs in and recieved chat logs
+- Allow client to send messages to server
+- If reciever is online, send message to reciever
+- Server stores messages in a log file
+
+-- Messages need to be sent using packets. I should create a packet module that can deal with this for me.

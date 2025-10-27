@@ -1,0 +1,1 @@
+pyuic5.exe -x ".\Main.ui" -o ".\Window.py"
